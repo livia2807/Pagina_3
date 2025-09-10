@@ -1,0 +1,21 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.nav2{
+    width: 100vw;
+    height: 300px;
+}
+.terceira, .macarrao, .pizza{
+width: 300px;
+}
+.images{
+    display: flex;
+    justify-content:space-evenly;
+    margin-top: 60px;
+}
+h2{
+    display: flex;
+    justify-content: space-evenly;
+}
